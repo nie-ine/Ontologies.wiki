@@ -19,6 +19,9 @@ The tables provide a quick overview of the content of the ontologies concerning 
 - [Knora Standoff Ontology](https://github.com/nie-ine/Knora/wiki/Knora-Standoff-Ontology)
 - [Knora Bibliography Ontology](https://github.com/nie-ine/Knora/wiki/Knora-Bibliography-Ontology)
 
+## NIE-INE Ontologies for the Humanities:
+[NIE-INE Ontologies]()
+
 ## Other Ontologies used in Humanities and Publishing:
 - General Ontologies:
 	- [Friend of a Friend (FOAF)](http://xmlns.com/foaf/0.1/)
