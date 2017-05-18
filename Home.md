@@ -20,7 +20,7 @@ The tables provide a quick overview of the content of the ontologies concerning 
 - [Knora Bibliography Ontology](https://github.com/nie-ine/Knora/wiki/Knora-Bibliography-Ontology)
 
 ## NIE-INE Ontologies for the Humanities:
-[NIE-INE Ontologies]()
+[NIE-INE Ontologies](https://github.com/nie-ine/Ontologies)
 
 ## Other Ontologies used in Humanities and Publishing:
 - General Ontologies:
