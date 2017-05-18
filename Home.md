@@ -11,10 +11,10 @@ Information needs to be expressed in a format that makes their **semantics machi
 ## Semantic Web technology:
 The [World Wide Web Consortium (W3C)](https://www.w3.org/) is an international organization occupied with standardization of the technology driving the Web, e.g. HTML and XML. In 2001 W3C started the Semantic Web initiative aka Web 3.0. The basic idea, already envisioned by Tim Berners-Lee in 1990, is to enhance the interoperability of computer systems through the introduction of machine interpretable or formal semantics of natural language. Basic elements of the Semantic Web technology are 3 languages with increasing expressiveness: Resource Description Framework (RDF), RDF Schema (RDFS) and Web Ontology Language (OWL). They are based on logic and math (First Order Logic, model theory and set theory). The languages have their own vocabularies or ontologies wherein their semantic elements are declared. Data of any kind, of every knowledge domain, can be expressed in these languages, requiring extension of the very basic semantics by declaring domain-specific ontologies.
 ## Knora Ontologies for the Humanities:
-[NIE-INE Ontologies](https://github.com/nie-ine/Ontologies)
+[Knora ontologies](https://github.com/nie-ine/Knora/wiki)
 
 ## NIE-INE Ontologies for the Humanities:
-[NIE-INE Ontologies](https://github.com/nie-ine/Ontologies)
+[NIE-INE ontologies](https://github.com/nie-ine/Ontologies)
 
 ## Other Ontologies used in Humanities and Publishing:
 - General Ontologies:
