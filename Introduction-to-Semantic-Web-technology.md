@@ -28,6 +28,7 @@ The [World Wide Web Consortium (W3C)](https://www.w3.org/) is an international o
 		- [DC Terms](http://purl.org/dc/terms/)
 	- [CIDOC Conceptual Reference Model (CRF)](http://www.cidoc-crm.org/)
 	- [Functional Requirements for Bibliographic Records (FRBR)](http://iflastandards.info/ns/fr/frbr/frbroo/)
+        - [SCTA](https://github.com/scta/scta-ontology/blob/master/SCTAOntologySpec.md)
 	- [Semantic Publishing and Referencing (SPAR)](http://www.sparontologies.net/)
 		- [FRBR-aligned Bibliographic Ontology (FaBiO)](http://www.sparontologies.net/ontologies/fabio)
 		- [Citation Typing Ontology (CiTO)](http://purl.org/spar/cito)
