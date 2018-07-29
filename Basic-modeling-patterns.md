@@ -1,0 +1,1 @@
+In order to implement semantic interoperability, a first big step is using web technology and the W3C Semantic Web standards to provide machine interpretable semantics (based on interpretation theory, set theory and first order predicate logic). A second step is providing basic interpretation models based on the former, with a very high usability.
